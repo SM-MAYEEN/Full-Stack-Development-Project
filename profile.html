@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - Nature's Platter</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="font-sans bg-gray-100">
+    <header class="bg-white py-4 shadow-sm">
+      <div class="container mx-auto flex justify-between items-center px-4">
+        <div class="flex items-center">
+          <img
+            src="assets/logo-green.png"
+            alt="Nature's Platter Logo"
+            class="h-10 mr-2"
+          />
+          <span class="text-green-700 font-bold text-xl">Nature's Platter</span>
+        </div>
+        <nav class="hidden md:flex space-x-6">
+          <a href="index.html" class="text-gray-700 hover:text-green-600"
+            >Home</a
+          >
+          <a href="shop.html" class="text-gray-700 hover:text-green-600"
+            >Shop</a
+          >
+          <a href="about.html" class="text-gray-700 hover:text-green-600"
+            >About Us</a
+          >
+          <a href="contact.html" class="text-gray-700 hover:text-green-600"
+            >Contact</a
+          >
+          <a href="profile.html" class="text-green-600 font-bold">Profile</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+      <div
+        id="profile-card"
+        class="max-w-3xl mx-auto bg-white rounded-lg shadow p-8"
+      >
+        <h1 class="text-3xl font-bold text-gray-800 mb-6">Your Profile</h1>
+        <div id="profile-content" class="space-y-4">
+          <p class="text-gray-600">Loading profile...</p>
+        </div>
+        <div class="mt-8">
+          <button
+            id="logout-button"
+            class="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded"
+          >
+            Logout
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <script src="profile.js"></script>
+  </body>
+</html>

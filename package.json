@@ -1,0 +1,13 @@
+{
+  "name": "assignment2-backend",
+  "version": "1.0.0",
+  "description": "Backend for Nature's Platter frontend project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "mongodb": "^5.8.0"
+  }
+}
